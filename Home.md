@@ -1,4 +1,4 @@
-Welcome to the **Printer, email and PDF versions** wiki! Feel free to edit for clarity and information. There  that can be cleaned up and posted here as well.
+Welcome to the **Printer, email and PDF versions** wiki! Feel free to edit for clarity and information. There [may be more info in the Drupal documentation](https://www.drupal.org/node/190171) that can be cleaned up and posted here as well.
 
 ## Configuration
 
