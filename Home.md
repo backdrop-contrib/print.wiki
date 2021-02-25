@@ -1,4 +1,4 @@
-Welcome to the **Printer, email and PDF versions** wiki!
+Welcome to the **Printer, email and PDF versions** wiki! Feel free to edit for clarity and information. There  that can be cleaned up and posted here as well.
 
 ## Configuration
 
