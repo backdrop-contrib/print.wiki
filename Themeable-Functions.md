@@ -1,8 +1,6 @@
 The following themeable functions are defined:
 
-  * `theme_print_format_link()`
-  * `theme_print_mail_format_link()`
-  * `theme_print_pdf_format_link()`
+  * `theme_print_format_link()`, `theme_print_mail_format_link()`, `theme_print_pdf_format_link()`
       Returns an array of formatted attributes for the Printer-friendly link.
 
   * `print_pdf_dompdf_footer($html)`
